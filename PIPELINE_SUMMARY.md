@@ -378,7 +378,7 @@ e5e4c48 feat: Add production-grade CI/CD pipeline for SC944D firmware
 - See `docs/FIRMWARE_RELEASE.md`
 
 **For questions:**
-- Contact: nicolas.rineau@gmail.com
+- Contact: support@essensys.fr
 
 ---
 
